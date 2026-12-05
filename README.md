@@ -8,7 +8,7 @@ If you need any specific good, or if you are making and india themed Anno 1800 m
 The project of an Indian region of this team is totally halted (at the momment), and I am revisiting the idea in a very different way.
 PS. ALL the goods in this reppo are free to use and was made for that indian mod.
 
-Not shared Prods:
+Not shared Prods (ask if you need it, to make it shared):
 
 -Sheesham Logs, Sheesham Timber, Roti, Paneer, Okra pods, Sitar, Teak Logs, Teak wood, Kalebash pumpkins, Vanilla, Musk, Ambra, Ghee, Cashew, Gin and Tonic, Ebony wood, Lotus flowers, Masala Paratha, Kallu, Thali, Acorn.
 

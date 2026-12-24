@@ -1,0 +1,208 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Sheesham Logs-->
+    <Text>
+      <GUID>1900100135</GUID>
+      <Text>Sheesham Logs</Text>
+    </Text>
+    <Text>
+      <GUID>1900100143</GUID>
+      <Text>Sheesham logs, a hardwood valued for its durability and decorative grain.</Text>
+    </Text>
+    <!-- START Sheesham Timber-->
+    <Text>
+      <GUID>1900100144</GUID>
+      <Text>Sheesham Timber</Text>
+    </Text>
+    <Text>
+      <GUID>1900100145</GUID>
+      <Text>Processed sheesham timber, used in construction and manufacturing for its hardness and
+        appearance.</Text>
+    </Text>
+    <!-- START Roti-->
+    <Text>
+      <GUID>1900100146</GUID>
+      <Text>Roti</Text>
+    </Text>
+    <Text>
+      <GUID>1900100147</GUID>
+      <Text>Traditional flatbread made from flour and cooked on a hot griddle.</Text>
+    </Text>
+    <!-- START Paneer-->
+    <Text>
+      <GUID>1900100150</GUID>
+      <Text>Paneer</Text>
+    </Text>
+    <Text>
+      <GUID>1900100151</GUID>
+      <Text>Fresh milk cheese used in various traditional recipes for its firm texture.</Text>
+    </Text>
+
+    <!-- START Okra pods-->
+    <Text>
+      <GUID>1900100154</GUID>
+      <Text>Okra pods</Text>
+    </Text>
+    <Text>
+      <GUID>1900100155</GUID>
+      <Text>Used as a vegetable in stews and traditional dishes.</Text>
+    </Text>
+    <!-- START Sitar -->
+    <Text>
+      <GUID>1900100156</GUID>
+      <Text>Sitar</Text>
+    </Text>
+    <Text>
+      <GUID>1900100157</GUID>
+      <Text>Traditional string instrument used in the performance of classical and popular music.</Text>
+    </Text>
+    <!-- START Teak wood -->
+    <Text>
+      <GUID>1900100158</GUID>
+      <Text>Teak wood</Text>
+    </Text>
+    <Text>
+      <GUID>1900100159</GUID>
+      <Text>Valued for its natural resistance and its use in furniture and construction.</Text>
+    </Text>
+    <!-- START Kalebash pumpkins -->
+    <Text>
+      <GUID>1900100160</GUID>
+      <Text>Kalebash pumpkins</Text>
+    </Text>
+    <Text>
+      <GUID>1900100161</GUID>
+      <Text>Grown for their pulp and used in food and traditional containers.</Text>
+    </Text>
+    <!-- START Vanilla-->
+    <Text>
+      <GUID>1900100174</GUID>
+      <Text>Vanilla</Text>
+    </Text>
+    <Text>
+      <GUID>1900100175</GUID>
+      <Text>An aromatic spice used to flavor desserts and beverages.</Text>
+    </Text>
+    <!-- START Musk-->
+    <Text>
+      <GUID>1900100176</GUID>
+      <Text>Musk</Text>
+    </Text>
+    <Text>
+      <GUID>1900100177</GUID>
+      <Text>An aromatic substance used in perfumery for its strong and lasting scent.</Text>
+    </Text>
+    <!-- START Ambra-->
+    <Text>
+      <GUID>1900100178</GUID>
+      <Text>Ambra</Text>
+    </Text>
+    <Text>
+      <GUID>1900100179</GUID>
+      <Text>Ambergris, an aromatic substance traditionally used in perfumery and special
+        preparations.</Text>
+    </Text>
+
+    <!-- START Ghee-->
+    <Text>
+      <GUID>1900100242</GUID>
+      <Text>Ghee</Text>
+    </Text>
+    <Text>
+      <GUID>1900100243</GUID>
+      <Text>Clarified butter used in cooking for its flavor and heat resistance.</Text>
+    </Text>
+    <!-- START Cashew-->
+    <Text>
+      <GUID>1900100244</GUID>
+      <Text>Cashew</Text>
+    </Text>
+    <Text>
+      <GUID>1900100245</GUID>
+      <Text>a nut used as food and in various culinary preparations.</Text>
+    </Text>
+    <!-- START Gin-->
+    <Text>
+      <GUID>1900100258</GUID>
+      <Text>Gin Tonic</Text>
+    </Text>
+    <Text>
+      <GUID>1900100259</GUID>
+      <Text>A distilled alcoholic beverage flavored with juniper berries and other herbs.</Text>
+    </Text>
+    <!-- START India Company Estate -->
+    <Text>
+      <GUID>1900100260</GUID>
+      <Text>India Company Estate</Text>
+    </Text>
+    <Text>
+      <GUID>1900100261</GUID>
+      <Text>The Honorable Company’s Estate</Text>
+    </Text>
+    <!-- START Evony Logs -->
+    <Text>
+      <GUID>1900100266</GUID>
+      <Text>Evony Logs</Text>
+    </Text>
+    <Text>
+      <GUID>1900100267</GUID>
+      <Text>A dense wood valued for its dark color and its use in fine craftsmanship.</Text>
+    </Text>
+    <!-- START Teak Logs-->
+    <Text>
+      <GUID>1900100268</GUID>
+      <Text>Teak Logs</Text>
+    </Text>
+    <Text>
+      <GUID>1900100269</GUID>
+      <Text>Valued for their natural durability and their use in construction and furniture.</Text>
+    </Text>
+    <!-- START Lotus flowers-->
+    <Text>
+      <GUID>1900100270</GUID>
+      <Text>Lotus flowers</Text>
+    </Text>
+    <Text>
+      <GUID>1900100271</GUID>
+      <Text>Grown for their ornamental value and their use in traditional preparations.</Text>
+    </Text>
+
+  <!-- START Masala Paratha-->
+  <Text>
+    <GUID>1900100293</GUID>
+    <Text>Masala Paratha</Text>
+  </Text>
+  <Text>
+    <GUID>1900100294</GUID>
+    <Text>Spiced flatbread prepared with an aromatic blend of seasonings.</Text>
+  </Text>
+  <!-- START Kallu-->
+  <Text>
+    <GUID>1900100299</GUID>
+    <Text>Kallu</Text>
+  </Text>
+  <Text>
+    <GUID>1900100300</GUID>
+    <Text>A fermented beverage made from palm sap.</Text>
+  </Text>
+  <!-- START Thali -->
+  <Text>
+    <GUID>1900100301</GUID>
+    <Text>Thali</Text>
+  </Text>
+  <Text>
+    <GUID>19001002302</GUID>
+    <Text>A plate for eating, made of metal or wood.</Text>
+  </Text>
+  <!-- START Accorn -->
+  <Text>
+    <GUID>1900100310</GUID>
+    <Text>Acorn</Text>
+  </Text>
+  <Text>
+    <GUID>1900100311</GUID>
+    <Text>A nut used as food and in the production of traditional flours.</Text>
+  </Text>
+
+  </ModOp>
+</ModOps>
